@@ -1,0 +1,38 @@
+[project]
+name = "rag-against-the-machine"
+version = "0.1.0"
+description = "A local Retrieval-Augmented Generation system for searching and answering questions about the vLLM codebase."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "accelerate>=1.15.0",
+    "fastapi>=0.142.2",
+    "fire>=0.7.1",
+    "nltk>=3.10.3",
+    "numpy>=2.2.6",
+    "pydantic>=2.13.5",
+    "sentence-transformers>=6.1.0",
+    "torch>=2.14.0",
+    "tqdm>=4.70.1",
+    "transformers>=5.17.0",
+    "typing-extensions>=4.4.0",
+    "uvicorn>=0.54.0",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.5.1",
+    "flake8>=7.4.1",
+    "mypy>=2.4.0",
+    "pydocstyle>=6.3.0",
+    "pytest>=9.1.1",
+    "types-tqdm>=4.70.0.20260906",
+]
+
+[tool.mypy]
+exclude = [
+    "^\\.venv/",
+    "^data/",
+	"^cache/",
+	"^vllm-0.10.1/",
+]
